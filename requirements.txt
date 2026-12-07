@@ -1,6 +1,0 @@
-DEPENDENCIES:
-
-1.fastapi
-2.uvicorn
-3.httpx
-4.pytest
